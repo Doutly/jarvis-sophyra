@@ -60,7 +60,7 @@ router.post('/', async (req, res, next) => {
       conversationId: conversation.id,
       department: selectedDepartment,
       reply: reply.text,
-      mode: process.env.OPENAI_API_KEY ? 'live' : 'demo'
+      mode: process.env.HF_TOKEN ? 'live' : 'demo'
     });
   } catch (error) {
     next(error);
