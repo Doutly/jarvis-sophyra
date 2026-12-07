@@ -5,7 +5,7 @@ import {
   Send, ShieldCheck, Users, Wallet, Workflow
 } from 'lucide-react';
 
-const API = '/api';
+const API = `${(import.meta.env.VITE_API_URL || '').replace(/\/$/, '')}/api`;
 
 const iconMap = {
   strategy: BriefcaseBusiness,
